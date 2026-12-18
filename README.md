@@ -91,23 +91,14 @@ This is the space where I spend most of my time, a place where imagination and c
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=matiasartur&show_icons=true&theme=dark" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=matiasartur&theme=dark&layout=compact" alt="Top languages" />
 </p>
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=matiasartur&theme=dark)
 
-<details>
-  <summary>📈 Activity graph</summary>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matiasartur&theme=github-compact&hide_border=true" alt="Activity graph" />
-</details>
+### 📈 Activity graph
 
----
-
-## 🐍 Contributions
-
-<img src="https://raw.githubusercontent.com/matiasartur/matiasartur/output/github-snake-dark.svg" alt="Snake animation" />
+<img src="https://ghchart.rshah.org/26a641/matiasartur" alt="Activity graph" width="100%" />
 
 ---
 
