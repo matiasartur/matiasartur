@@ -15,7 +15,7 @@ This is the space where i spend most of my time, a place where imagination and c
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Technologies & Tools
 
 ### 💻 **Frontend**
 <p align="left">
@@ -43,7 +43,7 @@ This is the space where i spend most of my time, a place where imagination and c
   </a>
 </p>
 
-### 🗄️ **Banco de Dados**
+### 🗄️ **database**
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,redis,sqlite,prisma" />
@@ -57,7 +57,7 @@ This is the space where i spend most of my time, a place where imagination and c
   </a>
 </p>
 
-### 🎨 **Design & Testes**
+### 🎨 **Design & Tests**
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=figma,jest,vitest,cypress,postman,vscode" />
@@ -81,7 +81,7 @@ This is the space where i spend most of my time, a place where imagination and c
 ---
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/matiasarturr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arturmatias0505@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/matiasarturr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arturmatias0505@gmail.com) [![linkedin](https://www.linkedin.com/in/matiasartur/)
 
 
 ---
