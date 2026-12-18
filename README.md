@@ -36,6 +36,21 @@ This is the space where i spend most of my time, a place where imagination and c
   </a>
 </p>
 
+### 🤖 **AI & Machine Learning**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
+  </a>
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/AI%20Training-Alignerr-4B32C3?style=for-the-badge&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
+
 ### 📱 **Mobile**
 <p align="left">
   <a href="https://skillicons.dev">
